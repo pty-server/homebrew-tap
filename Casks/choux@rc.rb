@@ -1,6 +1,6 @@
 cask "choux@rc" do
-  version "0.3.0"
-  sha256 "08a9709ffbdb250d9adee981c150727f0470a178ef5ee335be3c9cb25329e142"
+  version "0.4.0-rc.1"
+  sha256 "c53f20a6bd158287033263dbb6fa5b8c2dcac4c602a2644f96d95b04db4606a5"
 
   url "https://github.com/pty-server/choux/releases/download/v#{version}/choux_#{version}_aarch64.dmg"
   name "choux"
